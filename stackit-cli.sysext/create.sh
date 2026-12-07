@@ -4,7 +4,7 @@
 # STACKIT CLI system extension.
 #
 
-RELOAD_SERVICES_ON_MERGE="true"
+RELOAD_SERVICES_ON_MERGE="false"
 
 function list_available_versions() {
   list_github_releases "stackitcloud" "stackit-cli"
