@@ -39,7 +39,7 @@ storage:
         source: https://extensions.flatcar.org/extensions/noop.conf
   links:
     - path: /etc/systemd/system/multi-user.target.wants/tailscaled.service
-      target: /usr/local/lib/systemd/system/tailscaled.service
+      target: /usr/lib/systemd/system/tailscaled.service
       overwrite: true
     - target: /opt/extensions/tailscale/tailscale-v1.80.3-x86-64.raw
       path: /etc/extensions/tailscale.raw
